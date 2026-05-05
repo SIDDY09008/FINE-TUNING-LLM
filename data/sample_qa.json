@@ -1,0 +1,164 @@
+{
+  "data": [
+    {
+      "context": "The Transformer architecture was introduced in the paper 'Attention Is All You Need' by Vaswani et al. in 2017. It replaced recurrent neural networks with self-attention mechanisms, enabling much faster training through parallelization. The original Transformer was designed for machine translation and achieved state-of-the-art results on English-to-German and English-to-French translation benchmarks.",
+      "question": "When was the Transformer architecture introduced?",
+      "answers": {
+        "text": ["2017"],
+        "answer_start": [107]
+      }
+    },
+    {
+      "context": "BERT, which stands for Bidirectional Encoder Representations from Transformers, was developed by Google AI Language in 2018. BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. It achieved new state-of-the-art results on eleven natural language processing tasks.",
+      "question": "What does BERT stand for?",
+      "answers": {
+        "text": ["Bidirectional Encoder Representations from Transformers"],
+        "answer_start": [24]
+      }
+    },
+    {
+      "context": "DistilBERT is a smaller, faster version of BERT developed by Hugging Face. It retains 97% of BERT's language understanding capabilities while being 60% faster and 40% smaller. DistilBERT was trained using knowledge distillation, a technique where a smaller student model learns to reproduce the behavior of a larger teacher model.",
+      "question": "Who developed DistilBERT?",
+      "answers": {
+        "text": ["Hugging Face"],
+        "answer_start": [61]
+      }
+    },
+    {
+      "context": "DistilBERT is a smaller, faster version of BERT developed by Hugging Face. It retains 97% of BERT's language understanding capabilities while being 60% faster and 40% smaller. DistilBERT was trained using knowledge distillation, a technique where a smaller student model learns to reproduce the behavior of a larger teacher model.",
+      "question": "How much of BERT's capability does DistilBERT retain?",
+      "answers": {
+        "text": ["97%"],
+        "answer_start": [76]
+      }
+    },
+    {
+      "context": "PyTorch is an open-source machine learning framework developed by Meta AI. It provides tensor computation with strong GPU acceleration and a dynamic computational graph system called autograd. PyTorch has become one of the most popular deep learning frameworks, widely used in both research and production environments.",
+      "question": "Who developed PyTorch?",
+      "answers": {
+        "text": ["Meta AI"],
+        "answer_start": [62]
+      }
+    },
+    {
+      "context": "PyTorch is an open-source machine learning framework developed by Meta AI. It provides tensor computation with strong GPU acceleration and a dynamic computational graph system called autograd. PyTorch has become one of the most popular deep learning frameworks, widely used in both research and production environments.",
+      "question": "What is the name of PyTorch's computational graph system?",
+      "answers": {
+        "text": ["autograd"],
+        "answer_start": [178]
+      }
+    },
+    {
+      "context": "Transfer learning is a machine learning technique where a model trained on one task is reused as the starting point for a model on a different task. In natural language processing, transfer learning became hugely popular with the introduction of pre-trained language models like BERT and GPT. Fine-tuning these models on specific downstream tasks typically requires much less data and computation than training from scratch.",
+      "question": "What is transfer learning?",
+      "answers": {
+        "text": ["a machine learning technique where a model trained on one task is reused as the starting point for a model on a different task"],
+        "answer_start": [23]
+      }
+    },
+    {
+      "context": "The attention mechanism allows a model to focus on different parts of the input sequence when producing each element of the output. In the Transformer, multi-head attention is used, which runs multiple attention operations in parallel. Each head can learn to attend to different types of information, such as syntactic or semantic relationships between tokens.",
+      "question": "What does the attention mechanism allow a model to do?",
+      "answers": {
+        "text": ["focus on different parts of the input sequence when producing each element of the output"],
+        "answer_start": [39]
+      }
+    },
+    {
+      "context": "GPT-2, developed by OpenAI, is a large-scale language model with 1.5 billion parameters. It was trained on a dataset called WebText, which consists of text from web pages linked on Reddit with at least three upvotes. GPT-2 demonstrated impressive text generation capabilities and raised concerns about potential misuse for generating fake news.",
+      "question": "How many parameters does GPT-2 have?",
+      "answers": {
+        "text": ["1.5 billion"],
+        "answer_start": [62]
+      }
+    },
+    {
+      "context": "GPT-2, developed by OpenAI, is a large-scale language model with 1.5 billion parameters. It was trained on a dataset called WebText, which consists of text from web pages linked on Reddit with at least three upvotes. GPT-2 demonstrated impressive text generation capabilities and raised concerns about potential misuse for generating fake news.",
+      "question": "What dataset was GPT-2 trained on?",
+      "answers": {
+        "text": ["WebText"],
+        "answer_start": [126]
+      }
+    },
+    {
+      "context": "Fine-tuning is the process of taking a pre-trained model and training it further on a specific task or dataset. During fine-tuning, the model's weights are updated using a smaller learning rate to avoid catastrophic forgetting. This approach has become the standard practice in modern NLP, as it allows leveraging the knowledge captured during pre-training.",
+      "question": "Why is a smaller learning rate used during fine-tuning?",
+      "answers": {
+        "text": ["to avoid catastrophic forgetting"],
+        "answer_start": [157]
+      }
+    },
+    {
+      "context": "Tokenization is the process of breaking text into smaller units called tokens. Modern language models typically use subword tokenization methods such as Byte-Pair Encoding or WordPiece. These methods can handle out-of-vocabulary words by breaking them into known subword units, providing a good balance between vocabulary size and coverage.",
+      "question": "What tokenization methods do modern language models use?",
+      "answers": {
+        "text": ["Byte-Pair Encoding or WordPiece"],
+        "answer_start": [133]
+      }
+    },
+    {
+      "context": "The SQuAD dataset, short for Stanford Question Answering Dataset, is one of the most widely used benchmarks for evaluating question answering systems. SQuAD 1.1 contains over 100,000 question-answer pairs based on Wikipedia articles. Each question is paired with a passage from Wikipedia, and the answer is a span of text extracted from that passage.",
+      "question": "How many question-answer pairs does SQuAD 1.1 contain?",
+      "answers": {
+        "text": ["over 100,000"],
+        "answer_start": [148]
+      }
+    },
+    {
+      "context": "Knowledge distillation is a model compression technique introduced by Hinton et al. in 2015. In this approach, a smaller student model is trained to mimic the output distribution of a larger teacher model. The student learns from both the hard labels and the soft probability distributions produced by the teacher, resulting in a compact model that retains much of the teacher's performance.",
+      "question": "Who introduced knowledge distillation?",
+      "answers": {
+        "text": ["Hinton et al."],
+        "answer_start": [66]
+      }
+    },
+    {
+      "context": "Learning rate scheduling is a technique used to adjust the learning rate during training. Common strategies include linear decay, cosine annealing, and step decay. A warmup period is often used at the beginning of training, where the learning rate gradually increases from a small value to the target rate. This helps stabilize training in the early stages.",
+      "question": "What is the purpose of a warmup period?",
+      "answers": {
+        "text": ["helps stabilize training in the early stages"],
+        "answer_start": [303]
+      }
+    },
+    {
+      "context": "Gradient clipping is a technique used to prevent the exploding gradient problem during neural network training. When gradients exceed a specified threshold, they are scaled down to keep them within a manageable range. This technique is particularly important when training recurrent neural networks and transformer models with deep architectures.",
+      "question": "What problem does gradient clipping prevent?",
+      "answers": {
+        "text": ["the exploding gradient problem"],
+        "answer_start": [51]
+      }
+    },
+    {
+      "context": "The Adam optimizer, introduced by Kingma and Ba in 2014, combines the advantages of two other popular optimizers: AdaGrad and RMSProp. It maintains per-parameter learning rates that are adapted based on both the first and second moments of the gradients. AdamW is a variant that decouples weight decay from the gradient update, leading to better generalization.",
+      "question": "When was the Adam optimizer introduced?",
+      "answers": {
+        "text": ["2014"],
+        "answer_start": [47]
+      }
+    },
+    {
+      "context": "Mixed precision training uses both 16-bit and 32-bit floating point types during model training. By performing certain operations in lower precision, it reduces memory usage and speeds up computation on modern GPUs that have dedicated hardware for 16-bit operations. Libraries like NVIDIA Apex and PyTorch's native AMP make mixed precision training easy to implement.",
+      "question": "What are the benefits of mixed precision training?",
+      "answers": {
+        "text": ["reduces memory usage and speeds up computation"],
+        "answer_start": [120]
+      }
+    },
+    {
+      "context": "Hugging Face is a company that has become central to the modern NLP ecosystem. Their Transformers library provides thousands of pre-trained models for various tasks including text classification, question answering, and text generation. The library supports both PyTorch and TensorFlow backends, making it accessible to a wide range of practitioners.",
+      "question": "What backends does the Hugging Face Transformers library support?",
+      "answers": {
+        "text": ["PyTorch and TensorFlow"],
+        "answer_start": [271]
+      }
+    },
+    {
+      "context": "Extractive question answering is a task where the model must identify the exact span of text within a given passage that answers a question. Unlike generative question answering, the model does not produce new text but instead selects a start and end position within the context. This approach is simpler to evaluate and is used in benchmarks like SQuAD.",
+      "question": "How does extractive QA differ from generative QA?",
+      "answers": {
+        "text": ["the model does not produce new text but instead selects a start and end position within the context"],
+        "answer_start": [168]
+      }
+    }
+  ]
+}
